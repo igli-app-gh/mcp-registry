@@ -1,0 +1,54 @@
+name: igli
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - instagram
+    - carousel
+    - pdf
+    - marketing
+    - social-media
+    - remote
+about:
+  title: igli
+  description: Read public Instagram carousel text slide by slide as JSON (headline, body, CTA, caption, metadata) and make optional PDFs.
+  icon: https://avatars.githubusercontent.com/u/332890272?s=200&v=4
+remote:
+  transport_type: streamable-http
+  url: https://www.igli.app/api/mcp
+  headers:
+    Authorization: "Bearer ${IGLI_API_KEY}"
+config:
+  secrets:
+    - name: igli.api_key
+      env: IGLI_API_KEY
+      example: igli_live_...
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
